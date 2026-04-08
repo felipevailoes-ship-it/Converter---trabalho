@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Convertor de moedas do Felipão</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <div class="container">
+        <h1> 🤑 Conversor de moedas 🤑</h1>
+        <input type="number" id="value" placeholder="Digite o valor em BRL">
+
+        <select id="coin">
+            <option value="USD">Dólar</option>
+            <option value="EUR">Euro</option>
+            <option value="BTC">Bitcoin</option>
+        </select>
+
+        <button onclick="converte()">Converter</button>
+
+        <p id="result"></p>
+
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
